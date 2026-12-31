@@ -12,7 +12,8 @@ namespace pqrs::osx::launch_services {
 
 class status final {
 public:
-  status(OSStatus s) noexcept : status_(s) {
+  status(OSStatus s) noexcept
+      : status_(s) {
   }
 
   [[nodiscard]] OSStatus get() const noexcept {

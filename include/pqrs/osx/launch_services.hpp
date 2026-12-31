@@ -18,7 +18,8 @@ namespace pqrs::osx::launch_services {
                                                                         *cf_path,
                                                                         kCFURLPOSIXPathStyle,
                                                                         true))) {
-      return LSRegisterURL(*url, update);
+      return LSRegisterURL(*url,
+                           update);
     }
   }
 
